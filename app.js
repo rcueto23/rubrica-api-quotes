@@ -4,9 +4,9 @@ const port = 3000
 
 app.use(express.json());
 
-const quoteRouter = require("./routes/quotes.route")(express);
+const quotesRouter = require("./routes/quotes.route")(express);
 
-app.use("/", quoteRouter);
+app.use("/", quotesRouter);
 
 app.listen(port, () => {
   console.log(`Example app listening on port ${port}`)

@@ -1,6 +1,6 @@
 const { GetAllQuotes, GetRandomQuote, AddQuote } = require("../controllers/quotes.controller");
 
-function convertRouter (express) {
+function quotesRouter (express) {
 
     const router = express.Router();
 
@@ -12,4 +12,4 @@ function convertRouter (express) {
 
 }
 
-module.exports = convertRouter;
+module.exports = quotesRouter;
